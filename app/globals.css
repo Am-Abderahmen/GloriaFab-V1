@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-black: #0a0a0a;
+    --color-gold: #c9a84c;
+    --color-gold-light: #e4c97e;
+    --color-gold-dark: #a07830;
+    --color-off-white: #f5f2ed;
+    --color-light-grey: #e8e4df;
+    --color-mid-grey: #9a9590;
+    --color-dark-grey: #2a2825;
+    --color-dark-section: #111010;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #0a0a0a;
+    color: #f5f2ed;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #c9a84c;
+    color: #0a0a0a;
+  }
+}
